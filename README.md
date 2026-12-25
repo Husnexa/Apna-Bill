@@ -116,6 +116,8 @@ Apna Bill is not a government app and does not belong to any of these companies.
 
 Questions, problems or ideas: email **[support@husnexa.pk](mailto:support@husnexa.pk)** or [open an issue](https://github.com/Husnexa/Apna-Bill/issues).
 
+Website: **[husnexa.pk](https://husnexa.pk/)**
+
 ## License
 
 This page holds the app and its guide. The source code is not published.
