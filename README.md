@@ -1,0 +1,122 @@
+<p align="center"><img src="docs/logo.png" width="120" alt="Apna Bill logo: a house shaped like a bill, with signs for electricity, water and gas"></p>
+
+# Apna Bill (اپنا بل)
+
+Android app that keeps all the household bills of Pakistan in one place: what is left to pay, the last dates, and the units of the meter.
+**Developed by M. Husnan**
+
+In English, Urdu and Roman Urdu. Free, no account, no ads.
+
+<p align="center"><img src="docs/screenshots/intro.gif" alt="The app opens: the power comes along the wire and the house lights up" width="260"> &nbsp; <img src="docs/screenshots/demo.gif" alt="Bills, bill details, load calculator and solar in Apna Bill" width="260"></p>
+
+## Download
+
+Get **[`Apna-Bill.apk`](https://github.com/Husnexa/Apna-Bill/releases/latest/download/Apna-Bill.apk)**, open it on the phone and allow
+installing from that source (Android asks once). Made for Android 7 and newer. On an old phone, "Android System WebView"
+may need an update from the Play Store first; the app says so.
+
+### Download by QR code
+
+Point the phone's camera at this code. It always gives the newest version.
+
+<p align="center"><a href="https://github.com/Husnexa/Apna-Bill/releases/latest/download/Apna-Bill.apk"><img src="docs/qr.png" width="220" alt="QR code that downloads the newest Apna Bill app"></a></p>
+
+### Updates
+
+When a new version is out, the app says so at the top of its first screen. Press **Update**; your bills stay as they are.
+
+## How to start
+
+1. Press **Add a bill** and choose your company.
+2. Give the bill a name and type the number from the paper bill. A drawing shows where it stands.
+3. Press **Get bill**. If the company shows a picture code, type it yourself.
+4. The first screen now shows the amount and the days left. After paying, press **I paid it**.
+
+The app shows this by itself: open **How to use the app** and press **Watch**.
+
+<p align="center"><img src="docs/screenshots/guide.gif" alt="The guide in the app adds a bill by itself, step by step, in Roman Urdu" width="260"></p>
+
+## Companies
+
+- **Electricity:** LESCO, FESCO, MEPCO, GEPCO, IESCO, PESCO, HAZECO, TESCO, HESCO, SEPCO, QESCO, K-Electric
+- **Gas:** SNGPL, SSGC
+- **Water:** WASA Lahore, Faisalabad, Multan, Rawalpindi and Gujranwala, Karachi (KW&SC), Hyderabad (HW&SC)
+- **Other:** Suthra Punjab, PTCL, and any other bill typed by hand
+
+The app opens the company's own page, fills your number in and reads the bill. Where the company shows a picture code or a check,
+you complete it yourself; the app does not solve or go around it. Where there is none, the bill comes by itself: when the app is opened, and about 6 in the morning and evening while it is closed (some phones stop this to save battery).
+A bill can also be read from a PDF or a photo.
+
+## What it does
+
+- **Bills:** last dates, late charge, payments, receipts, calendar, reminders, home screen widget, the company's bill kept for offline use
+- **Inside the bill:** price, fixed charge, adjustments, taxes, discount and arrears, one by one, each in plain words
+- **Adding a bill:** a drawing shows where the number stands on the paper bill
+- **Meter:** safe, careful and danger limits set by the app or by you, a colour and a billing day for each meter, a reading record, readings from a photo or by voice
+- **Calculations:** bill estimate, unit rates, why a bill went up, comparing meters, budget, splitting a bill, tenants with sub-meters
+- **Electricity times:** an alert before load-shedding (from the times you write) and before the peak hours, which change with the season
+- **Other payments:** rent, school fees, internet, mobile packages, and how long a gas cylinder, water tanker or petrol lasts
+- **Checks:** warns when a bill does not look right; a daily plan to stay under 200 units
+- **Load of the house:** load calculator, solar, UPS and battery time, generator cost, old or inverter AC, leakage check
+- **Sharing:** message, picture, PDF, Excel file, complaint letter, family copy, backup
+- **For everyone:** a guide inside the app that explains every function and plays the first five steps by itself, bills read aloud, easy mode with big buttons, large text, two languages on one screen, light and dark theme, six colours, app lock, a wide layout on tablets
+
+## Screenshots
+
+| Home | Bill details | Load calculator |
+|---|---|---|
+| <img src="docs/screenshots/home.png" width="240" alt="Home with amount, units and last six bills"> | <img src="docs/screenshots/bill.png" width="240" alt="Details of one bill"> | <img src="docs/screenshots/appl.png" width="240" alt="Load calculator"> |
+
+| Solar | Bill estimate | Compare |
+|---|---|---|
+| <img src="docs/screenshots/sun.png" width="240" alt="Solar saving"> | <img src="docs/screenshots/est.png" width="240" alt="Bill estimate"> | <img src="docs/screenshots/cmp.png" width="240" alt="Two meters compared"> |
+
+| Load-shedding | 200 unit plan | Rent, fees, internet |
+|---|---|---|
+| <img src="docs/screenshots/ls.png" width="240" alt="Load-shedding times"> | <img src="docs/screenshots/plan.png" width="240" alt="Units left for each day"> | <img src="docs/screenshots/exp.png" width="240" alt="Rent, school fees and internet with their dates"> |
+
+| Dark | Urdu | Roman Urdu |
+|---|---|---|
+| <img src="docs/screenshots/home-dark.png" width="240" alt="Dark colours"> | <img src="docs/screenshots/home-urdu.png" width="240" alt="Home in Urdu"> | <img src="docs/screenshots/home-roman-urdu.png" width="240" alt="Home in Roman Urdu"> |
+
+| What the bill is made of | Where the number is | Two languages together |
+|---|---|---|
+| <img src="docs/screenshots/parts.png" width="240" alt="Price, charges and taxes of one bill"> | <img src="docs/screenshots/where.png" width="240" alt="Drawing of a bill with the number marked"> | <img src="docs/screenshots/two.png" width="240" alt="Home in English with Urdu under it"> |
+
+On a tablet:
+
+<img src="docs/screenshots/tablet.png" width="720" alt="Home on a tablet: the bill at one side, the buttons at the other">
+
+The bills in the pictures are samples.
+
+## Privacy
+
+- Bills, readings and receipts stay on the phone. The app has no server, no account and no advertising.
+- Saved bills, readings, receipts and the company's bills are locked on the phone (AES-256; the key is kept by the phone's own key store). If a phone's key store does not work, they are kept unlocked in the app's private storage. A picture, PDF or table you open or share is unlocked for that time; the app removes such copies when it is next opened, after an hour. Locked data does not move to a new phone by itself: make a backup file first.
+- Your bill number is sent only to the company's own website, to get your bill. For companies without a picture code this also happens up to twice a day while the app is closed, from about a week after the last date; it can be switched off under Reminders.
+- "Report a problem" opens your own mail app. You see the whole message first, and bill numbers and amounts are not put in it.
+- Photos and PDFs are read on the phone itself.
+- Once a day, when you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. A new version is installed only if you press the button and Android's own question is answered.
+- Speaking a reading and reading aloud use the phone's own speech service, usually Google's, which may work over the internet.
+- A backup or family file is not locked and contains bill numbers. Share it only with people you trust.
+
+## Status
+
+This is an early version. It was run on Android emulators (9, 11, 13 and 15) with sample bills. On a fresh Android 7 it asks for the update named above. It has not yet been checked with real bills of every company,
+so compare the amount and the last date with your paper bill the first time. If something is read wrongly, please
+[open an issue](https://github.com/Husnexa/Apna-Bill/issues) with the company's name, without your bill number.
+
+Estimates use the household rates of NEPRA S.R.O. 279(I)/2026 (February 2026) with 18% tax. Surcharges and adjustments come on top.
+Solar uses the rates of S.R.O. 1501(I)/2026 for April to June 2026. These rates change.
+The peak hours are those in NEPRA's LESCO decision of January 2026 and can be changed in the app. The bill check gives signs, not proof.
+
+Apna Bill is not a government app and does not belong to any of these companies.
+
+## Support
+
+Questions, problems or ideas: email **[support@husnexa.pk](mailto:support@husnexa.pk)** or [open an issue](https://github.com/Husnexa/Apna-Bill/issues).
+
+## License
+
+This page holds the app and its guide. The source code is not published.
+© 2026 M. Husnan. See [LICENSE](LICENSE).
