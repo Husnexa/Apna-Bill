@@ -103,7 +103,7 @@ The bills in the pictures are samples.
 - Your bill number is sent only to the company's own website, to get your bill. For companies without a picture code this also happens up to twice a day while the app is closed, from about a week after the last date; it can be switched off under Reminders.
 - "Report a problem" opens your own mail app. You see the whole message first, and bill numbers and amounts are not put in it.
 - Photos and PDFs are read on the phone itself.
-- Once a day, when you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. A new version is installed only if you press the button and Android's own question is answered.
+- When you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. A new version is installed only if you press the button and Android's own question is answered.
 - Speaking a reading and reading aloud use the phone's own speech service, usually Google's, which may work over the internet.
 - A backup or family file is not locked and contains bill numbers. Share it only with people you trust.
 
