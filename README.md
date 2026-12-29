@@ -21,16 +21,22 @@ Point the phone's camera at this code. It always gives the newest version.
 
 <p align="center"><a href="https://github.com/Husnexa/Apna-Bill/releases/latest/download/Apna-Bill.apk"><img src="docs/qr.png" width="220" alt="QR code that downloads the newest Apna Bill app"></a></p>
 
+The same code is inside the app: **Options → Give the app**. Someone scans it from your screen and gets the app; your bills are not sent.
+
+<p align="center"><img src="docs/screenshots/give.png" width="240" alt="The screen Give the app to someone, with its QR code"></p>
+
 ### Updates
 
 When a new version is out, the app says so at the top of its first screen. Press **Update**; your bills stay as they are.
 
 ## How to start
 
-1. Press **Add a bill** and choose your company.
+1. Press **Add bill** and choose your company.
 2. Give the bill a name and type the number from the paper bill. A drawing shows where it stands.
-3. Press **Get bill**. If the company shows a picture code, type it yourself.
+3. If the company asks for a picture code, its picture is on the same screen: type the letters, then press **Get bill**. The number is saved even without internet.
 4. The first screen now shows the amount and the days left. After paying, press **I paid it**.
+
+Every month after that: when a new bill is expected, the phone tells you. Tap that message, or press **Refresh** in the app, and type only the code; the number is never typed again.
 
 The app shows this by itself: open **How to use the app** and press **Watch**.
 
@@ -44,11 +50,12 @@ The app shows this by itself: open **How to use the app** and press **Watch**.
 - **Other:** Suthra Punjab, PTCL, and any other bill typed by hand
 
 The app opens the company's own page, fills your number in and reads the bill. Where the company shows a picture code or a check,
-you complete it yourself; the app does not solve or go around it. Where there is none, the bill comes by itself: when the app is opened, and about 6 in the morning and evening while it is closed (some phones stop this to save battery).
+you complete it yourself; the app shows you the picture but does not solve or go around it. Where there is none, the bill comes by itself: when the app is opened, and about 6 in the morning and evening while it is closed (some phones stop this to save battery).
 A bill can also be read from a PDF or a photo.
 
 ## What it does
 
+- **First screen:** all your bills pass by slowly in a slim strip, each with its amount and "4 days left", "Overdue" or "Paid"; put bills and buttons in your own order by moving them
 - **Bills:** last dates, late charge, payments, receipts, calendar, reminders, home screen widget, the company's bill kept for offline use
 - **Inside the bill:** price, fixed charge, adjustments, taxes, discount and arrears, one by one, each in plain words
 - **Adding a bill:** a drawing shows where the number stands on the paper bill
@@ -58,7 +65,7 @@ A bill can also be read from a PDF or a photo.
 - **Other payments:** rent, school fees, internet, mobile packages, and how long a gas cylinder, water tanker or petrol lasts
 - **Checks:** warns when a bill does not look right; a daily plan to stay under 200 units
 - **Load of the house:** load calculator, solar, UPS and battery time, generator cost, old or inverter AC, leakage check
-- **Sharing:** message, picture, PDF, Excel file, complaint letter, family copy, backup
+- **Sharing:** the app itself by QR code, message, picture, PDF, Excel file, complaint letter, family copy, backup
 - **For everyone:** a guide inside the app that explains every function and plays the first five steps by itself, bills read aloud, easy mode with big buttons, large text, two languages on one screen, light and dark theme, six colours, app lock, a wide layout on tablets
 
 ## Screenshots
