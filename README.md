@@ -15,6 +15,8 @@ Get **[`Apna-Bill.apk`](https://github.com/Husnexa/Apna-Bill/releases/latest/dow
 installing from that source (Android asks once). Made for Android 7 and newer. On an old phone, "Android System WebView"
 may need an update from the Play Store first; the app says so.
 
+If Google Play Protect says "App scan recommended", press **Scan app**, then **Install**.
+
 ### Download by QR code
 
 Point the phone's camera at this code. It always gives the newest version.
@@ -27,7 +29,7 @@ The same code is inside the app: **Options → Give the app**. Someone scans it 
 
 ### Updates
 
-When a new version is out, the app says so at the top of its first screen. Press **Update**; your bills stay as they are.
+When a new version is out, the app says so at the top of its first screen. Press **Update**: it downloads inside the app, then Android asks you to confirm. Your bills stay as they are.
 
 ## How to start
 
@@ -50,7 +52,7 @@ The app shows this by itself: open **How to use the app** and press **Watch**.
 - **Other:** Suthra Punjab, PTCL, and any other bill typed by hand
 
 The app opens the company's own page, fills your number in and reads the bill. Where the company shows a picture code or a check,
-you complete it yourself; the app shows you the picture but does not solve or go around it. Where there is none, the bill comes by itself: when the app is opened, and about 6 in the morning and evening while it is closed (some phones stop this to save battery).
+you complete it yourself; the app shows you the picture but does not solve or go around it. Where there is none, the bill comes by itself when the app is opened.
 A bill can also be read from a PDF or a photo.
 
 ## What it does
@@ -104,7 +106,7 @@ The bills in the pictures are samples.
 
 - Bills, readings and receipts stay on the phone. The app has no server, no account and no advertising.
 - Saved bills, readings, receipts and the company's bills are locked on the phone (AES-256; the key is kept by the phone's own key store). If a phone's key store does not work, they are kept unlocked in the app's private storage. A picture, PDF or table you open or share is unlocked for that time; the app removes such copies when it is next opened, after an hour. Locked data does not move to a new phone by itself: make a backup file first.
-- Your bill number is sent only to the company's own website, to get your bill. For companies without a picture code this also happens up to twice a day while the app is closed, from about a week after the last date; it can be switched off under Reminders.
+- Your bill number is sent only to the company's own website, to get your bill. Bills are fetched only while the app is open.
 - "Report a problem" opens your own mail app. You see the whole message first, and bill numbers and amounts are not put in it.
 - Photos and PDFs are read on the phone itself.
 - When you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. A new version is installed only if you press the button and Android's own question is answered.
