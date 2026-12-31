@@ -29,7 +29,7 @@ The same code is inside the app: **Options → Give the app**. Someone scans it 
 
 ### Updates
 
-When a new version is out, the app says so at the top of its first screen. Press **Update**: it downloads inside the app, then Android asks you to confirm. Your bills stay as they are.
+When a new version is out, the app says so at the top of its first screen. Press **Update**: it downloads inside the app and is checked. Then press **Install**, and Android asks you to confirm. The first time, Android also asks you to allow installing from Apna Bill. Your bills stay as they are.
 
 ## How to start
 
@@ -59,9 +59,10 @@ A bill can also be read from a PDF or a photo.
 
 - **First screen:** all your bills pass by slowly in a slim strip, each with its amount and "4 days left", "Overdue" or "Paid"; electricity, gas, water, PTCL, sanitation and other bills each have their own button with what is left to pay; put bills and buttons in your own order by moving them
 - **Bills:** last dates, late charge, payments, receipts, calendar, reminders, home screen widget, the company's bill kept for offline use
-- **Inside the bill:** price, fixed charge, adjustments, taxes, discount and arrears, one by one, each in plain words
+- **Inside the bill:** price, fixed charge, adjustments, taxes, discount and arrears, one by one, each in plain words; also solar units, gas pressure and the company's complaint number, if they are on the bill
+- **Record:** every bill and reading is kept, and can be sent as a PDF report
 - **Adding a bill:** a drawing shows where the number stands on the paper bill
-- **Meter:** the reading printed on the bill comes in by itself when the bill is refreshed (if the company's page shows it), safe, careful and danger limits set by the app or by you, a colour and a billing day for each meter, a reading record, readings from a photo or by voice
+- **Meter:** one short list; press a meter and it opens in its place. The reading printed on the bill comes in by itself when the bill is refreshed (if the company's page shows it). Protected or Unprotected is shown for each meter, you choose the line under it (the likely bill, units left, units a day or units used today), and a small sign opens the company's bill. Safe, careful and danger limits set by the app or by you, a colour and a billing day for each meter, a reading record, readings from a photo or by voice
 - **Calculations:** bill estimate, unit rates, why a bill went up, comparing meters, budget, splitting a bill, tenants with sub-meters
 - **Electricity times:** an alert before load-shedding (from the times you write) and before the peak hours, which change with the season
 - **Other payments:** rent, school fees, internet, mobile packages, and how long a gas cylinder, water tanker or petrol lasts
@@ -78,7 +79,7 @@ A bill can also be read from a PDF or a photo.
 
 | Bills by type | All bills | Meters |
 |---|---|---|
-| <img src="docs/screenshots/types.png" width="240" alt="Electricity, gas, water, PTCL, sanitation and other bills on the first screen"> | <img src="docs/screenshots/all.png" width="240" alt="Only the electricity bills"> | <img src="docs/screenshots/meters.png" width="240" alt="Units used since the reading on the bill"> |
+| <img src="docs/screenshots/types.png" width="240" alt="Electricity, gas, water, PTCL, sanitation and other bills on the first screen"> | <img src="docs/screenshots/all.png" width="240" alt="Only the electricity bills"> | <img src="docs/screenshots/meters.png" width="240" alt="Two meters in one list, marked Protected and Unprotected"> |
 
 | Solar | Bill estimate | Compare |
 |---|---|---|
