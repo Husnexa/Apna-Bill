@@ -29,16 +29,25 @@ The same code is inside the app: **Options → Give the app**. Someone scans it 
 
 ### Updates
 
-When a new version is out, the app says so at the top of its first screen. Press **Update**: it downloads inside the app and is checked. Then press **Install**, and Android asks you to confirm. The first time, Android also asks you to allow installing from Apna Bill. Your bills stay as they are.
+When a new version is out, the app says so at the top of its first screen. Your bills stay as they are.
+
+1. Press **Update**. The file downloads inside the app and is checked.
+2. Pull down the top edge of the phone's screen and press **Apna Bill update**.
+3. Android asks. Press **Update**. The first time, it may also ask you to allow installing from that source.
+
+A screen in the app shows these steps. If you do not see the message, press **Cannot see it? Press here** on that screen.
+On Android 8 and 9 the phone asks where to save the file instead: press **Save**. On Android 7 its own question opens at once.
+
+<p align="center"><img src="docs/screenshots/update.png" width="240" alt="The screen that shows how to put the update on, in three steps"></p>
 
 ## How to start
 
 1. Press **Add bill** and choose your company.
 2. Give the bill a name and type the number from the paper bill. A drawing shows where it stands.
-3. If the company asks for a picture code, its picture is on the same screen: type the letters, then press **Get bill**. The number is saved even without internet.
+3. Press **Get bill**. The company's own page opens with your number filled in. If it shows a picture code, type the letters and press the page's button. The number is saved even without internet.
 4. The first screen now shows the amount and the days left. After paying, press **I paid it**.
 
-Every month after that: when a new bill is expected, the phone tells you. Tap that message, or press **Refresh** in the app, and type only the code; the number is never typed again.
+Every month after that: when a new bill is expected, the phone tells you. Tap that message, or press **Refresh** in the app, and type only the code on the company's page; the number is never typed again.
 
 The app shows this by itself: open **How to use the app** and press **Watch**.
 
@@ -52,7 +61,7 @@ The app shows this by itself: open **How to use the app** and press **Watch**.
 - **Other:** Suthra Punjab, PTCL, and any other bill typed by hand
 
 The app opens the company's own page, fills your number in and reads the bill. Where the company shows a picture code or a check,
-you complete it yourself; the app shows you the picture but does not solve or go around it. Where there is none, the bill comes by itself when the app is opened.
+you complete it yourself; the app does not solve or go around it. Where there is none, press Refresh and the bill is read from that page. The page is always in front of you, never hidden.
 A bill can also be read from a PDF or a photo.
 
 ## What it does
@@ -110,7 +119,7 @@ The bills in the pictures are samples.
 - Your bill number is sent only to the company's own website, to get your bill. Bills are fetched only while the app is open.
 - "Report a problem" opens your own mail app. You see the whole message first, and bill numbers and amounts are not put in it.
 - Photos and PDFs are read on the phone itself.
-- When you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. A new version is installed only if you press the button and Android's own question is answered.
+- When you open it, the app asks GitHub if there is a newer version. Nothing about you or your bills is sent. This can be switched off in Settings. When you press the button, the new version is downloaded, checked and given to the phone's own download manager; you press its message, and Android asks you. The app cannot install anything itself.
 - Speaking a reading and reading aloud use the phone's own speech service, usually Google's, which may work over the internet.
 - A backup or family file is not locked and contains bill numbers. Share it only with people you trust.
 
